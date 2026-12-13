@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Owner dashboard</title>
+<style>body{margin:0;font:16px system-ui,sans-serif;background:#f4f2ef;color:#201716}main{max-width:720px;margin:auto;padding:16px}
+form{background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px;margin:0 0 12px}label{display:block;margin-bottom:8px;font-size:14px}
+input:not([type=checkbox]),select{display:block;box-sizing:border-box;width:100%;padding:10px;font:inherit}
+button{padding:10px 16px;margin:4px 4px 4px 0;border:0;border-radius:6px;background:#5c1614;color:#fff;font:inherit;cursor:pointer}button.alt{background:#666}
+img{max-width:90px;display:block}#msg{position:sticky;top:0;background:#ffe9a8;padding:8px}#msg:empty{display:none}</style></head><body><main>
+<h1>Mama Ji Burger dashboard</h1><p id="msg" role="status"></p>
+<form id="login"><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" required></label><button>Log in</button></form>
+<div id="app" hidden><div id="tabs"></div><div id="list"></div></div></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="/config.js"></script><script src="/admin/admin.js"></script></body></html>
